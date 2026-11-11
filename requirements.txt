@@ -1,0 +1,8 @@
+torch>=2.4
+torchvision
+transformers>=4.56   # DINOv3 support
+numpy
+opencv-python-headless
+pillow
+tqdm
+pysodmetrics         # import name: py_sod_metrics (S/E/F/MAE evaluation)
